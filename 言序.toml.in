@@ -11,6 +11,7 @@
 默认 = "src/主.yx"
 
 [权限]
+原生扩展 = true
 图形界面 = true
 剪贴板 = true
 文件对话框 = true

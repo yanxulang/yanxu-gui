@@ -30,6 +30,7 @@ yanbao run --manifest-path 我的窗口
 言窗 = { 包 = "yanxu-gui", git = "https://github.com/yanxulang/yanxu-gui.git", 修订 = "v1.0.0", 版 = "^1.0" }
 
 [权限]
+原生扩展 = true
 图形界面 = true
 剪贴板 = false
 文件对话框 = false

@@ -1,19 +1,19 @@
 lock_version = 2
-manifest_checksum = "3b9bd9575de93c63177c00ad0e6b399a241d211e2876bc2cd70ef8654f60bce9"
+manifest_checksum = "0801ea2f0cd3bb62323500f8b612a7ba7858cae10a0fe99d4d879f40fecdf614"
 target = "aarch64-apple-darwin"
 generator = "1.1.12"
 
 [root_dependencies]
-"言窗" = "yanxu-gui@1.0.0#a5b4b144f221-29dd2c536efe18bc"
+"言窗" = "yanxu-gui@1.0.0#a5b4b144f221-3ba16c5d6fbeabe3"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "yanxu-gui@1.0.0#a5b4b144f221-29dd2c536efe18bc"
+id = "yanxu-gui@1.0.0#a5b4b144f221-3ba16c5d6fbeabe3"
 name = "yanxu-gui"
 version = "1.0.0"
 source = "path:.."
-checksum = "29dd2c536efe18bc64610f19fa793ae55c8ff0c4d90432af876a61994e1f9e14"
+checksum = "3ba16c5d6fbeabe385b5235619736c33630b8014802b2d7877b4c8af87fdabaa"
 entry = "src/主.yx"
 target = "aarch64-apple-darwin"
 minimum_yanxu = ">=1.1.12"
@@ -27,5 +27,5 @@ minimum_yanxu = ">=1.1.12"
 abi = 2
 target = "aarch64-apple-darwin"
 path = "dist/aarch64-apple-darwin/libyanxu_gui_native.dylib"
-checksum = "c4fe80eaaaf119f1ab9cd2d4b7052c69a5fafb3242c97f990c2315abf9cc45eb"
-size = 8977696
+checksum = "a598aadba866c2e603f370cf630b3c0c56fc23b6101e04e6451931738e9630f8"
+size = 8517824
