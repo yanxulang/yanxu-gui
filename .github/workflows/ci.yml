@@ -77,10 +77,10 @@ jobs:
           test "$(find tests -maxdepth 1 -type f -name '*.yx' | wc -l)" -eq 3
           test "$(grep -h -o '测试\.' tests/*.yx | wc -l)" -eq 38
           test "$(find docs -maxdepth 1 -type f -name '*.md' | wc -l)" -eq 9
-          grep -Fxq 'version = "1.0.0"' Cargo.toml
+          grep -Fxq 'version = "1.0.1"' Cargo.toml
           grep -Fxq 'rust-version = "1.92"' Cargo.toml
           grep -Fxq '名称 = "yanxu-gui"' 言序.toml.in
-          grep -Fxq '版本 = "1.0.0"' 言序.toml.in
+          grep -Fxq '版本 = "1.0.1"' 言序.toml.in
           grep -Fxq '言序 = ">=1.1.12"' 言序.toml.in
           grep -Fxq '许可 = "MIT OR Apache-2.0"' 言序.toml.in
           grep -Fxq '默认 = "src/主.yx"' 言序.toml.in
@@ -90,7 +90,7 @@ jobs:
           grep -Fxq '文件对话框 = true' 言序.toml.in
           grep -Fxq 'ABI = 2' 言序.toml.in
           for manifest in examples/言序.toml tests/言序.toml; do
-            grep -Fxq '版本 = "1.0.0"' "$manifest"
+            grep -Fxq '版本 = "1.0.1"' "$manifest"
             grep -Fxq '言序 = ">=1.1.12"' "$manifest"
             grep -Fq '版 = "^1.0"' "$manifest"
             grep -Fxq '原生扩展 = true' "$manifest"
@@ -173,7 +173,7 @@ jobs:
               -e '/^checksum = /d' \
               -e '/^path = "dist\//d' \
               -e '/^size = /d' \
-              -e 's/(yanxu-gui@1\.0\.0#)[^"]+/\1<dynamic>/g' "$1"
+              -e 's/(yanxu-gui@1\.0\.1#)[^"]+/\1<dynamic>/g' "$1"
           }
           normalize_lock "$RUNNER_TEMP/examples-committed.lock" \
             > "$RUNNER_TEMP/examples-committed.normalized"
@@ -331,7 +331,7 @@ jobs:
           done
           test "$(find dist -type f | wc -l)" -eq 6
           test "$(grep -c '^\[原生\.' 言序.toml)" -eq 6
-          grep -Fxq '版本 = "1.0.0"' 言序.toml
+          grep -Fxq '版本 = "1.0.1"' 言序.toml
           grep -Fxq '言序 = ">=1.1.12"' 言序.toml
           grep -Fxq 'ABI = 2' 言序.toml
           tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
