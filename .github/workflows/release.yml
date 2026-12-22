@@ -1,0 +1,204 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 已验证并推送的版本标签（例如 v1.0.1）
+        required: true
+        type: string
+      ci_run_id:
+        description: 对应标签提交已全绿通过的 CI Run ID（含 yanxu-gui-six-targets 制品）
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yanxu-gui-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: 校验六目标制品并发布 Release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          fetch-depth: 0
+          ref: ${{ inputs.tag }}
+
+      - name: 校验标签、版本与全绿 CI 绑定
+        id: verify
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          CI_RUN_ID: ${{ inputs.ci_run_id }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if ! [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "标签格式无效：$TAG（须为 vX.Y.Z）" >&2
+            exit 1
+          fi
+          if ! [[ "$CI_RUN_ID" =~ ^[0-9]+$ ]]; then
+            echo "CI Run ID 格式无效：$CI_RUN_ID" >&2
+            exit 1
+          fi
+          version="${TAG#v}"
+          grep -Fxq "版本 = \"$version\"" 言序.toml.in
+          grep -Fq "## $version" CHANGELOG.md
+
+          tag_commit="$(git rev-list -n 1 "$TAG")"
+          git fetch origin main --tags
+          main_commit="$(git rev-parse origin/main)"
+          if ! git merge-base --is-ancestor "$tag_commit" "$main_commit"; then
+            echo "标签提交 $tag_commit 不属于 origin/main 主线" >&2
+            exit 1
+          fi
+
+          run_json="$(gh api "repos/$REPOSITORY/actions/runs/$CI_RUN_ID")"
+          run_status="$(printf '%s' "$run_json" | jq -r '.status')"
+          run_conclusion="$(printf '%s' "$run_json" | jq -r '.conclusion')"
+          run_sha="$(printf '%s' "$run_json" | jq -r '.head_sha')"
+          run_name="$(printf '%s' "$run_json" | jq -r '.name')"
+          if [[ "$run_name" != "CI" || "$run_status" != "completed" || "$run_conclusion" != "success" ]]; then
+            echo "CI Run $CI_RUN_ID 未满足已全绿通过要求（name=$run_name, status=$run_status, conclusion=$run_conclusion）" >&2
+            exit 1
+          fi
+          if [[ "$run_sha" != "$tag_commit" ]]; then
+            echo "CI Run $CI_RUN_ID 提交 ($run_sha) 与标签提交 ($tag_commit) 不一致" >&2
+            exit 1
+          fi
+
+          if gh release view "$TAG" --repo "$REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $TAG 已存在，拒绝覆盖既有发行" >&2
+            exit 1
+          fi
+
+          {
+            echo "tag=$TAG"
+            echo "version=$version"
+            echo "commit=$tag_commit"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: 下载六目标制品并生成注册表专用归档
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CI_RUN_ID: ${{ inputs.ci_run_id }}
+          VERSION: ${{ steps.verify.outputs.version }}
+          TAG: ${{ steps.verify.outputs.tag }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/yanxu-gui-release"
+          rm -rf "$work"
+          mkdir -p "$work/download" "$work/unpacked" "$work/pkg-staging" "$work/out"
+
+          gh run download "$CI_RUN_ID" --repo "$REPOSITORY" \
+            --name yanxu-gui-six-targets \
+            --dir "$work/download"
+
+          (cd "$work/download" && sha256sum -c yanxu-gui-six-targets.sha256)
+          tar -xzf "$work/download/yanxu-gui-six-targets.tar.gz" -C "$work/unpacked"
+          grep -Fxq "版本 = \"$VERSION\"" "$work/unpacked/言序.toml"
+
+          python3 - "$work/unpacked" "$work/table.md" <<'PY'
+          import hashlib, os, sys
+          unpacked, out_table = sys.argv[1], sys.argv[2]
+          manifest = open(os.path.join(unpacked, "言序.toml"), encoding="utf-8").read()
+          targets = [
+              ("x86_64-unknown-linux-gnu", "libyanxu_gui_native.so"),
+              ("aarch64-unknown-linux-gnu", "libyanxu_gui_native.so"),
+              ("x86_64-apple-darwin", "libyanxu_gui_native.dylib"),
+              ("aarch64-apple-darwin", "libyanxu_gui_native.dylib"),
+              ("x86_64-pc-windows-msvc", "yanxu_gui_native.dll"),
+              ("aarch64-pc-windows-msvc", "yanxu_gui_native.dll"),
+          ]
+          lines = [
+              "| 目标 | SHA-256 | 字节 |",
+              "| --- | --- | ---: |",
+          ]
+          for target, fname in targets:
+              path = os.path.join(unpacked, "dist", target, fname)
+              data = open(path, "rb").read()
+              digest = hashlib.sha256(data).hexdigest()
+              size = len(data)
+              assert f'校验和 = "{digest}"' in manifest, f"SHA mismatch for {target}"
+              assert f'大小 = {size}' in manifest, f"Size mismatch for {target}"
+              lines.append(f"| {target} | {digest} | {size:,} |")
+          with open(out_table, "w", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
+          PY
+
+          cp -a "$work/unpacked/." "$work/pkg-staging/"
+          rm -f "$work/pkg-staging/examples/言序.toml" "$work/pkg-staging/tests/言序.toml"
+          pkg_name="yanxu-gui-$VERSION-package.tar.gz"
+          pkg_sha="yanxu-gui-$VERSION-package.sha256"
+          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
+            -czf "$work/out/$pkg_name" -C "$work/pkg-staging" .
+          cp "$work/download/yanxu-gui-six-targets.tar.gz" "$work/out/"
+          cp "$work/download/yanxu-gui-six-targets.sha256" "$work/out/"
+
+          (
+            cd "$work/out"
+            sha256sum "$pkg_name" > "$pkg_sha"
+            sha256sum -c yanxu-gui-six-targets.sha256
+            sha256sum -c "$pkg_sha"
+          )
+
+          six_size="$(wc -c < "$work/out/yanxu-gui-six-targets.tar.gz" | tr -d ' ')"
+          six_digest="$(awk '{print $1}' "$work/out/yanxu-gui-six-targets.sha256")"
+          pkg_size="$(wc -c < "$work/out/$pkg_name" | tr -d ' ')"
+          pkg_digest="$(awk '{print $1}' "$work/out/$pkg_sha")"
+
+          python3 - "$VERSION" "$CI_RUN_ID" "$REPOSITORY" "$work/table.md" \
+            "$six_size" "$six_digest" "$pkg_name" "$pkg_size" "$pkg_digest" \
+            "$work/notes.md" <<'PY'
+          import re, sys
+          version, run_id, repo, table_path, six_size, six_sha, pkg_name, pkg_size, pkg_sha, out_path = sys.argv[1:]
+          changelog = open("CHANGELOG.md", encoding="utf-8").read()
+          m = re.search(rf"(?ms)^## {re.escape(version)}[^\n]*\n(.*?)(?=^## |\Z)", changelog)
+          section = m.group(1).strip() if m else f"言窗 {version} 稳定补丁发布。"
+          table = open(table_path, encoding="utf-8").read().strip()
+          parts = [
+              f"# 言窗 {version}",
+              "",
+              section,
+              "",
+              "## 官方六目标制品",
+              "",
+              f"标签 CI：[{run_id}](https://github.com/{repo}/actions/runs/{run_id})",
+              "",
+              table,
+              "",
+              f"聚合归档 `yanxu-gui-six-targets.tar.gz` 为 {int(six_size):,} 字节，SHA-256 为 `{six_sha}`。",
+              "",
+              "## 注册表专用归档",
+              "",
+              f"`{pkg_name}` 复用上述六目标制品和根包清单，只排除示例与测试目录中的两个嵌套项目清单，以满足包解析器对唯一根清单的安全要求。归档大小为 {int(pkg_size):,} 字节，SHA-256 为 `{pkg_sha}`；同名 `.sha256` 文件随 Release 提供。",
+              "",
+          ]
+          with open(out_path, "w", encoding="utf-8") as f:
+              f.write("\n".join(parts))
+          PY
+
+          gh release create "$TAG" \
+            --repo "$REPOSITORY" \
+            --title "言窗 $VERSION" \
+            --notes-file "$work/notes.md" \
+            "$work/out/yanxu-gui-six-targets.tar.gz" \
+            "$work/out/yanxu-gui-six-targets.sha256" \
+            "$work/out/$pkg_name" \
+            "$work/out/$pkg_sha"
+
+          test "$(gh release view "$TAG" --repo "$REPOSITORY" \
+            --json isDraft,assets \
+            --jq '.isDraft == false and (.assets | length) == 4')" = "true"
