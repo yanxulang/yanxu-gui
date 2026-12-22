@@ -142,8 +142,18 @@ jobs:
           rm -f "$work/pkg-staging/examples/言序.toml" "$work/pkg-staging/tests/言序.toml"
           pkg_name="yanxu-gui-$VERSION-package.tar.gz"
           pkg_sha="yanxu-gui-$VERSION-package.sha256"
-          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
-            -czf "$work/out/$pkg_name" -C "$work/pkg-staging" .
+          (
+            cd "$work/pkg-staging"
+            find . -mindepth 1 -maxdepth 1 -printf '%P\n' | LC_ALL=C sort \
+              | tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
+                -czf "$work/out/$pkg_name" -T -
+          )
+          tar -tzf "$work/out/$pkg_name" > "$work/pkg-entries.txt"
+          if grep -Eq '^\./?$' "$work/pkg-entries.txt"; then
+            echo "注册表归档不得包含 ./ 根条目" >&2
+            exit 1
+          fi
+          grep -Fxq '言序.toml' "$work/pkg-entries.txt"
           cp "$work/download/yanxu-gui-six-targets.tar.gz" "$work/out/"
           cp "$work/download/yanxu-gui-six-targets.sha256" "$work/out/"
 
