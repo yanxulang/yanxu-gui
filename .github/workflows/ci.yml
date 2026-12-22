@@ -84,6 +84,7 @@ jobs:
           grep -Fxq '言序 = ">=1.1.12"' 言序.toml.in
           grep -Fxq '许可 = "MIT OR Apache-2.0"' 言序.toml.in
           grep -Fxq '默认 = "src/主.yx"' 言序.toml.in
+          grep -Fxq '原生扩展 = true' 言序.toml.in
           grep -Fxq '图形界面 = true' 言序.toml.in
           grep -Fxq '剪贴板 = true' 言序.toml.in
           grep -Fxq '文件对话框 = true' 言序.toml.in
@@ -92,6 +93,7 @@ jobs:
             grep -Fxq '版本 = "1.0.0"' "$manifest"
             grep -Fxq '言序 = ">=1.1.12"' "$manifest"
             grep -Fq '版 = "^1.0"' "$manifest"
+            grep -Fxq '原生扩展 = true' "$manifest"
             grep -Fxq '图形界面 = true' "$manifest"
           done
           grep -Fxq '剪贴板 = true' examples/言序.toml

@@ -43,6 +43,7 @@ iOS、Android 和 32 位目标不属于 1.0.0 支持矩阵。
 
 | 能力 | 清单权限 | 未授权行为 |
 | --- | --- | --- |
+| 装载言窗原生后端 | `原生扩展 = true` | `NATIVE_PERMISSION` |
 | 运行窗口事件循环 | `图形界面 = true` | `GUI_PERMISSION` |
 | 系统剪贴板 | `剪贴板 = true` | `GUI_PERMISSION_CLIPBOARD` |
 | 文件与目录对话框 | `文件对话框 = true` | `GUI_PERMISSION_DIALOG` |
