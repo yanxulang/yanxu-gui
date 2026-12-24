@@ -139,7 +139,8 @@ jobs:
           PY
 
           cp -a "$work/unpacked/." "$work/pkg-staging/"
-          rm -f "$work/pkg-staging/examples/言序.toml" "$work/pkg-staging/tests/言序.toml"
+          rm -f "$work/pkg-staging/examples/言序.toml" "$work/pkg-staging/tests/言序.toml" \
+            "$work/pkg-staging/examples/言序.lock" "$work/pkg-staging/tests/言序.lock"
           pkg_name="yanxu-gui-$VERSION-package.tar.gz"
           pkg_sha="yanxu-gui-$VERSION-package.sha256"
           (
@@ -151,6 +152,10 @@ jobs:
           tar -tzf "$work/out/$pkg_name" > "$work/pkg-entries.txt"
           if grep -Eq '^\./?$' "$work/pkg-entries.txt"; then
             echo "注册表归档不得包含 ./ 根条目" >&2
+            exit 1
+          fi
+          if grep -Eq '(^|/)言序\.lock$' "$work/pkg-entries.txt"; then
+            echo "注册表归档不得包含嵌套言序.lock" >&2
             exit 1
           fi
           grep -Fxq '言序.toml' "$work/pkg-entries.txt"
@@ -193,7 +198,7 @@ jobs:
               "",
               "## 注册表专用归档",
               "",
-              f"`{pkg_name}` 复用上述六目标制品和根包清单，只排除示例与测试目录中的两个嵌套项目清单，以满足包解析器对唯一根清单的安全要求。归档大小为 {int(pkg_size):,} 字节，SHA-256 为 `{pkg_sha}`；同名 `.sha256` 文件随 Release 提供。",
+              f"`{pkg_name}` 复用上述六目标制品和根包清单，排除示例与测试目录中的嵌套项目清单与锁文件（`言序.toml`、`言序.lock`），并采用规范根相对路径打包，满足言序 1.2.0+ 包解析器对发布包内容与保留路径的安全要求。归档大小为 {int(pkg_size):,} 字节，SHA-256 为 `{pkg_sha}`；同名 `.sha256` 文件随 Release 提供。",
               "",
           ]
           with open(out_path, "w", encoding="utf-8") as f:

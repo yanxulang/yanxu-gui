@@ -1,17 +1,17 @@
 lock_version = 2
-manifest_checksum = "2826e3a9f58a2c3ac52ab99a611740d136f713afe2f7c698b04de6a2bb2cc4f4"
+manifest_checksum = "0342e2b4adee65241aeb3fe293298095305a1a78d39a2aacca17bbef51da406a"
 target = "aarch64-apple-darwin"
 generator = "1.1.12"
 
 [root_dependencies]
-"言窗" = "yanxu-gui@1.0.1#a5b4b144f221-3ba16c5d6fbeabe3"
+"言窗" = "yanxu-gui@1.0.2#a5b4b144f221-3ba16c5d6fbeabe3"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "yanxu-gui@1.0.1#a5b4b144f221-3ba16c5d6fbeabe3"
+id = "yanxu-gui@1.0.2#a5b4b144f221-3ba16c5d6fbeabe3"
 name = "yanxu-gui"
-version = "1.0.1"
+version = "1.0.2"
 source = "path:.."
 checksum = "3ba16c5d6fbeabe385b5235619736c33630b8014802b2d7877b4c8af87fdabaa"
 entry = "src/主.yx"
