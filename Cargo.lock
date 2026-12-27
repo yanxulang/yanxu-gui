@@ -3854,7 +3854,13 @@ dependencies = [
  "image",
  "rfd",
  "sha2",
+ "yanxu-native-sdk",
 ]
+
+[[package]]
+name = "yanxu-native-sdk"
+version = "2.0.0-rc.1"
+source = "git+https://github.com/yanxulang/yanxu?rev=6e6e6ffed828b641f7d9c9b8804315734c6661e0#6e6e6ffed828b641f7d9c9b8804315734c6661e0"
 
 [[package]]
 name = "yoke"
