@@ -10,11 +10,11 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex, MutexGuard};
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
-const TYPE_APP: &[u8] = b"yanxu.gui.application";
-const TYPE_WINDOW: &[u8] = b"yanxu.gui.window";
-const TYPE_LAYOUT: &[u8] = b"yanxu.gui.layout";
-const TYPE_CONTROL: &[u8] = b"yanxu.gui.control";
-const TYPE_TIMER: &[u8] = b"yanxu.gui.timer";
+const TYPE_APP: &str = "yanxu.gui.application";
+const TYPE_WINDOW: &str = "yanxu.gui.window";
+const TYPE_LAYOUT: &str = "yanxu.gui.layout";
+const TYPE_CONTROL: &str = "yanxu.gui.control";
+const TYPE_TIMER: &str = "yanxu.gui.timer";
 const MAX_CANVAS_COMMANDS: usize = 16_384;
 const MAX_CANVAS_MEMORY: usize = 64 * 1024 * 1024;
 const MAX_IMAGE_DIMENSION: u32 = 4_096;
@@ -89,15 +89,9 @@ impl Drop for GuiResource {
     }
 }
 
-pub unsafe extern "C" fn drop_gui_resource(resource: *mut c_void) {
-    if !resource.is_null() {
-        drop(unsafe { Box::from_raw(resource.cast::<GuiResource>()) });
-    }
-}
-
 pub struct ResourceOutput {
     pub resource: Box<GuiResource>,
-    pub type_name: &'static [u8],
+    pub type_name: &'static str,
     pub parent: u64,
 }
 
@@ -533,7 +527,7 @@ fn resource_output(
     kind: ResourceKind,
     id: u64,
     host: HostApi,
-    type_name: &'static [u8],
+    type_name: &'static str,
     parent: u64,
 ) -> Output {
     Output::Resource(ResourceOutput {
@@ -1160,7 +1154,7 @@ fn parse_hex_color(value: &str) -> Result<[u8; 4], &'static str> {
         return Err("GUI_COLOR");
     }
     let mut color = [0, 0, 0, 255];
-    for (index, component) in value.as_bytes().chunks_exact(2).enumerate() {
+    for (index, component) in value.as_bytes().as_chunks::<2>().0.iter().enumerate() {
         color[index] = u8::from_str_radix(std::str::from_utf8(component).unwrap(), 16)
             .map_err(|_| "GUI_COLOR")?;
     }

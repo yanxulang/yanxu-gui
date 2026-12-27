@@ -7,96 +7,57 @@ use abi::*;
 use backend::{HostApi, Operation, Output};
 use std::ffi::c_void;
 use std::panic::{AssertUnwindSafe, catch_unwind};
-use std::ptr;
 use std::sync::OnceLock;
+use yanxu_native_sdk::{ModuleBuilder, OwnedResource, SdkValue, validate_raw_host};
 
 static MODULE: OnceLock<usize> = OnceLock::new();
-static MODULE_NAME: &[u8] = b"yanxu-gui";
 static ERROR_MESSAGE: &[u8] = b"yanxu-gui rejected the operation";
 static PANIC_CODE: &[u8] = b"GUI_BACKEND_PANIC";
 static PANIC_MESSAGE: &[u8] = b"panic isolated inside yanxu-gui backend";
 
-#[repr(C)]
-struct NativeHostPrefix {
-    abi_version: u32,
-    struct_size: usize,
-}
-
-static FUNCTIONS: &[(&[u8], Operation)] = &[
-    ("应用创建".as_bytes(), Operation::CreateApplication),
-    ("窗口创建".as_bytes(), Operation::CreateWindow),
-    ("布局创建".as_bytes(), Operation::CreateLayout),
-    ("控件创建".as_bytes(), Operation::CreateControl),
-    ("属性设置".as_bytes(), Operation::SetProperty),
-    ("属性获取".as_bytes(), Operation::GetProperty),
-    ("事件绑定".as_bytes(), Operation::BindEvent),
-    ("显示".as_bytes(), Operation::Show),
-    ("隐藏".as_bytes(), Operation::Hide),
-    ("关闭".as_bytes(), Operation::Close),
-    ("运行".as_bytes(), Operation::Run),
-    ("退出".as_bytes(), Operation::Exit),
-    ("定时器创建".as_bytes(), Operation::CreateTimer),
-    ("主题设置".as_bytes(), Operation::SetTheme),
-    ("剪贴板读取".as_bytes(), Operation::ClipboardRead),
-    ("剪贴板写入".as_bytes(), Operation::ClipboardWrite),
-    ("文件对话框".as_bytes(), Operation::Dialog),
-    ("画布命令".as_bytes(), Operation::CanvasCommand),
-    ("自定义事件".as_bytes(), Operation::EmitCustom),
-    ("调试快照".as_bytes(), Operation::DebugSnapshot),
+static FUNCTIONS: &[(&str, Operation)] = &[
+    ("应用创建", Operation::CreateApplication),
+    ("窗口创建", Operation::CreateWindow),
+    ("布局创建", Operation::CreateLayout),
+    ("控件创建", Operation::CreateControl),
+    ("属性设置", Operation::SetProperty),
+    ("属性获取", Operation::GetProperty),
+    ("事件绑定", Operation::BindEvent),
+    ("显示", Operation::Show),
+    ("隐藏", Operation::Hide),
+    ("关闭", Operation::Close),
+    ("运行", Operation::Run),
+    ("退出", Operation::Exit),
+    ("定时器创建", Operation::CreateTimer),
+    ("主题设置", Operation::SetTheme),
+    ("剪贴板读取", Operation::ClipboardRead),
+    ("剪贴板写入", Operation::ClipboardWrite),
+    ("文件对话框", Operation::Dialog),
+    ("画布命令", Operation::CanvasCommand),
+    ("自定义事件", Operation::EmitCustom),
+    ("调试快照", Operation::DebugSnapshot),
 ];
 
-static RESOURCE_TYPES: &[&[u8]] = &[
-    b"yanxu.gui.application",
-    b"yanxu.gui.window",
-    b"yanxu.gui.layout",
-    b"yanxu.gui.control",
-    b"yanxu.gui.timer",
+static RESOURCE_TYPES: &[&str] = &[
+    "yanxu.gui.application",
+    "yanxu.gui.window",
+    "yanxu.gui.layout",
+    "yanxu.gui.control",
+    "yanxu.gui.timer",
 ];
 
 #[unsafe(no_mangle)]
 pub extern "C" fn yanxu_native_module_v2() -> *const NativeModule {
     *MODULE.get_or_init(|| {
-        let functions = Box::leak(
-            FUNCTIONS
-                .iter()
-                .map(|(name, operation)| NativeFunction {
-                    name: name.as_ptr(),
-                    name_length: name.len(),
-                    context: (*operation as usize) as *mut c_void,
-                    call: Some(dispatch),
-                })
-                .collect::<Vec<_>>()
-                .into_boxed_slice(),
-        );
-        let resource_types = Box::leak(
-            RESOURCE_TYPES
-                .iter()
-                .map(|name| name.as_ptr())
-                .collect::<Vec<_>>()
-                .into_boxed_slice(),
-        );
-        let resource_lengths = Box::leak(
-            RESOURCE_TYPES
-                .iter()
-                .map(|name| name.len())
-                .collect::<Vec<_>>()
-                .into_boxed_slice(),
-        );
-        Box::into_raw(Box::new(NativeModule {
-            abi_version: ABI,
-            struct_size: std::mem::size_of::<NativeModule>(),
-            name: MODULE_NAME.as_ptr(),
-            name_length: MODULE_NAME.len(),
-            functions: functions.as_ptr(),
-            function_count: functions.len(),
-            constants: ptr::null(),
-            constant_count: 0,
-            resource_types: resource_types.as_ptr(),
-            resource_type_lengths: resource_lengths.as_ptr(),
-            resource_type_count: resource_types.len(),
-            free_value: Some(bridge::free_value),
-            capabilities: 0b111_1111,
-        })) as usize
+        let mut builder = ModuleBuilder::new("yanxu-gui").capabilities(0b111_1111);
+        for &(name, operation) in FUNCTIONS {
+            builder =
+                builder.function_with_context(name, (operation as usize) as *mut c_void, dispatch);
+        }
+        for &resource_type in RESOURCE_TYPES {
+            builder = builder.resource_type(resource_type);
+        }
+        builder.build_leaked() as usize
     }) as *const NativeModule
 }
 
@@ -128,24 +89,9 @@ unsafe extern "C" fn dispatch(
             OK
         }
         Ok(Ok(Output::Resource(resource))) => {
-            let raw = Box::into_raw(resource.resource).cast::<c_void>();
-            let descriptor = Box::new(NativeResource {
-                struct_size: std::mem::size_of::<NativeResource>(),
-                resource: raw,
-                type_name: resource.type_name.as_ptr(),
-                type_name_length: resource.type_name.len(),
-                parent: resource.parent,
-                drop_resource: Some(backend::drop_gui_resource),
-            });
-            unsafe {
-                *output = Value {
-                    kind: RESOURCE,
-                    data: ValueData {
-                        resource: Box::into_raw(descriptor),
-                    },
-                    ..Value::default()
-                }
-            };
+            let owned =
+                OwnedResource::from_boxed(resource.type_name, resource.parent, resource.resource);
+            unsafe { *output = SdkValue::Resource(owned).into_raw() };
             OK
         }
         Ok(Err(code)) => fail(error, code),
@@ -164,11 +110,8 @@ unsafe extern "C" fn dispatch(
 }
 
 unsafe fn read_host(host: *const NativeHost) -> Result<HostApi, &'static str> {
-    let prefix = unsafe { host.cast::<NativeHostPrefix>().as_ref() }.ok_or("GUI_HOST_ABI")?;
-    if prefix.abi_version != ABI || prefix.struct_size < std::mem::size_of::<NativeHost>() {
-        return Err("GUI_HOST_ABI");
-    }
-    Ok(HostApi(unsafe { host.read() }))
+    let host = unsafe { validate_raw_host(host) }.map_err(|_| "GUI_HOST_ABI")?;
+    Ok(HostApi(host))
 }
 
 fn fail(error: *mut NativeError, code: &'static str) -> i32 {
@@ -186,6 +129,7 @@ fn fail(error: *mut NativeError, code: &'static str) -> i32 {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::ptr;
 
     #[test]
     fn host_table_is_not_read_past_an_undersized_prefix() {
