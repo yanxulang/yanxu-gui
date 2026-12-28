@@ -13,12 +13,14 @@
       "kind": "function",
       "name": "错误详情",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [
         {
@@ -37,7 +39,7 @@
           }
         }
       ],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.错误详情",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.错误详情",
       "result": {
         "arguments": [
           {
@@ -142,12 +144,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -190,7 +194,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -218,15 +222,17 @@
           "kind": "method",
           "name": "类型",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.类型",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.类型",
           "result": {
             "kind": "named",
             "link": {
@@ -254,15 +260,17 @@
           "kind": "method",
           "name": "目标",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.目标",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.目标",
           "result": {
             "kind": "named",
             "link": {
@@ -290,15 +298,17 @@
           "kind": "method",
           "name": "时间",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.时间",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.时间",
           "result": {
             "kind": "named",
             "link": {
@@ -326,15 +336,17 @@
           "kind": "method",
           "name": "横坐标",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.横坐标",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.横坐标",
           "result": {
             "kind": "named",
             "link": {
@@ -362,15 +374,17 @@
           "kind": "method",
           "name": "纵坐标",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.纵坐标",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.纵坐标",
           "result": {
             "kind": "named",
             "link": {
@@ -398,15 +412,17 @@
           "kind": "method",
           "name": "按键",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.按键",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.按键",
           "result": {
             "kind": "named",
             "link": {
@@ -434,15 +450,17 @@
           "kind": "method",
           "name": "修饰键",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.修饰键",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.修饰键",
           "result": {
             "kind": "named",
             "link": {
@@ -470,15 +488,17 @@
           "kind": "method",
           "name": "鼠标按钮",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.鼠标按钮",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.鼠标按钮",
           "result": {
             "kind": "named",
             "link": {
@@ -506,15 +526,17 @@
           "kind": "method",
           "name": "文字",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.文字",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.文字",
           "result": {
             "kind": "named",
             "link": {
@@ -542,15 +564,17 @@
           "kind": "method",
           "name": "已处理",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.已处理",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.已处理",
           "result": {
             "kind": "named",
             "link": {
@@ -578,15 +602,17 @@
           "kind": "method",
           "name": "处理",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.处理",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.处理",
           "result": {
             "kind": "named",
             "link": {
@@ -614,15 +640,17 @@
           "kind": "method",
           "name": "详情",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件.详情",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件.详情",
           "result": {
             "kind": "named",
             "link": {
@@ -640,21 +668,24 @@
       ],
       "name": "事件",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.事件",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.事件",
       "superclass": null,
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "事件"
       }
@@ -701,12 +732,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -725,7 +758,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -753,12 +786,14 @@
           "kind": "method",
           "name": "窗口",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -801,7 +836,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.窗口",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.窗口",
           "result": {
             "kind": "named",
             "link": {
@@ -813,8 +848,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "窗口"
               }
@@ -836,15 +872,17 @@
           "kind": "method",
           "name": "运行",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.运行",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.运行",
           "result": {
             "kind": "named",
             "link": {
@@ -872,15 +910,17 @@
           "kind": "method",
           "name": "退出",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.退出",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.退出",
           "result": {
             "kind": "named",
             "link": {
@@ -908,15 +948,17 @@
           "kind": "method",
           "name": "关闭",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.关闭",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.关闭",
           "result": {
             "kind": "named",
             "link": {
@@ -944,12 +986,14 @@
           "kind": "method",
           "name": "主题",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -968,7 +1012,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.主题",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.主题",
           "result": {
             "kind": "named",
             "link": {
@@ -996,12 +1040,14 @@
           "kind": "method",
           "name": "定时器",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1051,8 +1097,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -1073,7 +1120,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.定时器",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.定时器",
           "result": {
             "kind": "named",
             "link": {
@@ -1085,8 +1132,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "定时器"
               }
@@ -1108,15 +1156,17 @@
           "kind": "method",
           "name": "调试快照",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用.调试快照",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用.调试快照",
           "result": {
             "arguments": [
               {
@@ -1158,21 +1208,24 @@
       ],
       "name": "应用",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.应用",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.应用",
       "superclass": null,
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "应用"
       }
@@ -1219,12 +1272,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1282,7 +1337,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -1310,12 +1365,14 @@
           "kind": "method",
           "name": "纵向布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1358,7 +1415,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.纵向布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.纵向布局",
           "result": {
             "kind": "named",
             "link": {
@@ -1370,8 +1427,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -1393,12 +1451,14 @@
           "kind": "method",
           "name": "横向布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1441,7 +1501,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.横向布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.横向布局",
           "result": {
             "kind": "named",
             "link": {
@@ -1453,8 +1513,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -1476,12 +1537,14 @@
           "kind": "method",
           "name": "网格布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1524,7 +1587,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.网格布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.网格布局",
           "result": {
             "kind": "named",
             "link": {
@@ -1536,8 +1599,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -1559,12 +1623,14 @@
           "kind": "method",
           "name": "层叠布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1607,7 +1673,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.层叠布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.层叠布局",
           "result": {
             "kind": "named",
             "link": {
@@ -1619,8 +1685,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -1642,12 +1709,14 @@
           "kind": "method",
           "name": "滚动布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1690,7 +1759,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.滚动布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.滚动布局",
           "result": {
             "kind": "named",
             "link": {
@@ -1702,8 +1771,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -1725,15 +1795,17 @@
           "kind": "method",
           "name": "显示",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.显示",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.显示",
           "result": {
             "kind": "named",
             "link": {
@@ -1761,15 +1833,17 @@
           "kind": "method",
           "name": "隐藏",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.隐藏",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.隐藏",
           "result": {
             "kind": "named",
             "link": {
@@ -1797,15 +1871,17 @@
           "kind": "method",
           "name": "关闭",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.关闭",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.关闭",
           "result": {
             "kind": "named",
             "link": {
@@ -1833,12 +1909,14 @@
           "kind": "method",
           "name": "关闭时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1858,8 +1936,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -1880,7 +1959,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.关闭时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.关闭时",
           "result": {
             "kind": "named",
             "link": {
@@ -1908,12 +1987,14 @@
           "kind": "method",
           "name": "缩放时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -1933,8 +2014,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -1955,7 +2037,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.缩放时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.缩放时",
           "result": {
             "kind": "named",
             "link": {
@@ -1983,12 +2065,14 @@
           "kind": "method",
           "name": "移动时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2008,8 +2092,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -2030,7 +2115,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.移动时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.移动时",
           "result": {
             "kind": "named",
             "link": {
@@ -2058,12 +2143,14 @@
           "kind": "method",
           "name": "拖放时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2083,8 +2170,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -2105,7 +2193,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.拖放时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.拖放时",
           "result": {
             "kind": "named",
             "link": {
@@ -2133,12 +2221,14 @@
           "kind": "method",
           "name": "标题",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2157,7 +2247,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.标题",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.标题",
           "result": {
             "kind": "named",
             "link": {
@@ -2185,15 +2275,17 @@
           "kind": "method",
           "name": "取标题",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.取标题",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.取标题",
           "result": {
             "kind": "named",
             "link": {
@@ -2221,12 +2313,14 @@
           "kind": "method",
           "name": "图标",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2245,7 +2339,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.图标",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.图标",
           "result": {
             "kind": "named",
             "link": {
@@ -2273,12 +2367,14 @@
           "kind": "method",
           "name": "最大化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2297,7 +2393,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.最大化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.最大化",
           "result": {
             "kind": "named",
             "link": {
@@ -2325,12 +2421,14 @@
           "kind": "method",
           "name": "最小化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2349,7 +2447,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.最小化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.最小化",
           "result": {
             "kind": "named",
             "link": {
@@ -2377,12 +2475,14 @@
           "kind": "method",
           "name": "全屏",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2401,7 +2501,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.全屏",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.全屏",
           "result": {
             "kind": "named",
             "link": {
@@ -2429,12 +2529,14 @@
           "kind": "method",
           "name": "置顶",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2453,7 +2555,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.置顶",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.置顶",
           "result": {
             "kind": "named",
             "link": {
@@ -2481,12 +2583,14 @@
           "kind": "method",
           "name": "可缩放",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2505,7 +2609,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.可缩放",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.可缩放",
           "result": {
             "kind": "named",
             "link": {
@@ -2533,15 +2637,17 @@
           "kind": "method",
           "name": "居中",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.居中",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.居中",
           "result": {
             "kind": "named",
             "link": {
@@ -2569,15 +2675,17 @@
           "kind": "method",
           "name": "DPI",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.DPI",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.DPI",
           "result": {
             "kind": "named",
             "link": {
@@ -2605,15 +2713,17 @@
           "kind": "method",
           "name": "位置",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口.位置",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口.位置",
           "result": {
             "arguments": [
               {
@@ -2644,21 +2754,24 @@
       ],
       "name": "窗口",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.窗口",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.窗口",
       "superclass": null,
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "窗口"
       }
@@ -2705,12 +2818,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2783,7 +2898,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -2811,15 +2926,17 @@
           "kind": "method",
           "name": "关闭",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.关闭",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.关闭",
           "result": {
             "kind": "named",
             "link": {
@@ -2847,12 +2964,14 @@
           "kind": "method",
           "name": "文字",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2871,7 +2990,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.文字",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.文字",
           "result": {
             "kind": "named",
             "link": {
@@ -2883,8 +3002,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "文字"
               }
@@ -2906,12 +3026,14 @@
           "kind": "method",
           "name": "按钮",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -2930,7 +3052,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.按钮",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.按钮",
           "result": {
             "kind": "named",
             "link": {
@@ -2942,8 +3064,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "按钮"
               }
@@ -2965,12 +3088,14 @@
           "kind": "method",
           "name": "输入框",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3013,7 +3138,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.输入框",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.输入框",
           "result": {
             "kind": "named",
             "link": {
@@ -3025,8 +3150,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "输入框"
               }
@@ -3048,12 +3174,14 @@
           "kind": "method",
           "name": "多行输入框",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3096,7 +3224,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.多行输入框",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.多行输入框",
           "result": {
             "kind": "named",
             "link": {
@@ -3108,8 +3236,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "多行输入框"
               }
@@ -3131,12 +3260,14 @@
           "kind": "method",
           "name": "复选框",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3155,7 +3286,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.复选框",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.复选框",
           "result": {
             "kind": "named",
             "link": {
@@ -3167,8 +3298,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "复选框"
               }
@@ -3190,12 +3322,14 @@
           "kind": "method",
           "name": "单选框",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3229,7 +3363,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.单选框",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.单选框",
           "result": {
             "kind": "named",
             "link": {
@@ -3241,8 +3375,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "单选框"
               }
@@ -3264,12 +3399,14 @@
           "kind": "method",
           "name": "下拉选择",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3301,7 +3438,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.下拉选择",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.下拉选择",
           "result": {
             "kind": "named",
             "link": {
@@ -3313,8 +3450,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "下拉选择"
               }
@@ -3336,12 +3474,14 @@
           "kind": "method",
           "name": "滑块",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3390,7 +3530,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.滑块",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.滑块",
           "result": {
             "kind": "named",
             "link": {
@@ -3402,8 +3542,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "滑块"
               }
@@ -3425,12 +3566,14 @@
           "kind": "method",
           "name": "进度条",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3449,7 +3592,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.进度条",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.进度条",
           "result": {
             "kind": "named",
             "link": {
@@ -3461,8 +3604,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "进度条"
               }
@@ -3484,12 +3628,14 @@
           "kind": "method",
           "name": "图片",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3508,7 +3654,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.图片",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.图片",
           "result": {
             "kind": "named",
             "link": {
@@ -3520,8 +3666,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "图片"
               }
@@ -3543,12 +3690,14 @@
           "kind": "method",
           "name": "列表",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3580,7 +3729,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.列表",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.列表",
           "result": {
             "kind": "named",
             "link": {
@@ -3592,8 +3741,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "列表"
               }
@@ -3615,15 +3765,17 @@
           "kind": "method",
           "name": "分隔线",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.分隔线",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.分隔线",
           "result": {
             "kind": "named",
             "link": {
@@ -3635,8 +3787,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "控件"
               }
@@ -3658,12 +3811,14 @@
           "kind": "method",
           "name": "标签页",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3695,7 +3850,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.标签页",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.标签页",
           "result": {
             "kind": "named",
             "link": {
@@ -3707,8 +3862,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "标签页"
               }
@@ -3730,12 +3886,14 @@
           "kind": "method",
           "name": "菜单",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3782,7 +3940,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.菜单",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.菜单",
           "result": {
             "kind": "named",
             "link": {
@@ -3794,8 +3952,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "菜单"
               }
@@ -3817,12 +3976,14 @@
           "kind": "method",
           "name": "画布",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3865,7 +4026,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.画布",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.画布",
           "result": {
             "kind": "named",
             "link": {
@@ -3877,8 +4038,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "画布"
               }
@@ -3900,12 +4062,14 @@
           "kind": "method",
           "name": "纵向布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -3948,7 +4112,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.纵向布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.纵向布局",
           "result": {
             "kind": "named",
             "link": {
@@ -3960,8 +4124,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -3983,12 +4148,14 @@
           "kind": "method",
           "name": "横向布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4031,7 +4198,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.横向布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.横向布局",
           "result": {
             "kind": "named",
             "link": {
@@ -4043,8 +4210,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -4066,12 +4234,14 @@
           "kind": "method",
           "name": "网格布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4114,7 +4284,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.网格布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.网格布局",
           "result": {
             "kind": "named",
             "link": {
@@ -4126,8 +4296,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -4149,12 +4320,14 @@
           "kind": "method",
           "name": "滚动布局",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4197,7 +4370,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局.滚动布局",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局.滚动布局",
           "result": {
             "kind": "named",
             "link": {
@@ -4209,8 +4382,9 @@
               "target": {
                 "kind": "class",
                 "module": {
-                  "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                  "namespace": "file"
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-gui@2.0.0"
                 },
                 "name": "布局"
               }
@@ -4222,21 +4396,24 @@
       ],
       "name": "布局",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.布局",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.布局",
       "superclass": null,
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "布局"
       }
@@ -4283,12 +4460,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4361,7 +4540,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -4389,12 +4568,14 @@
           "kind": "method",
           "name": "属性",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4428,7 +4609,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.属性",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.属性",
           "result": {
             "kind": "named",
             "link": {
@@ -4456,12 +4637,14 @@
           "kind": "method",
           "name": "取属性",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4480,7 +4663,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.取属性",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.取属性",
           "result": {
             "kind": "named",
             "link": {
@@ -4508,12 +4691,14 @@
           "kind": "method",
           "name": "事件",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4548,8 +4733,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -4570,7 +4756,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.事件",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.事件",
           "result": {
             "kind": "named",
             "link": {
@@ -4598,12 +4784,14 @@
           "kind": "method",
           "name": "自定义事件",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4637,7 +4825,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.自定义事件",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.自定义事件",
           "result": {
             "kind": "named",
             "link": {
@@ -4665,15 +4853,17 @@
           "kind": "method",
           "name": "显示",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.显示",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.显示",
           "result": {
             "kind": "named",
             "link": {
@@ -4701,15 +4891,17 @@
           "kind": "method",
           "name": "隐藏",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.隐藏",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.隐藏",
           "result": {
             "kind": "named",
             "link": {
@@ -4737,15 +4929,17 @@
           "kind": "method",
           "name": "关闭",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.关闭",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.关闭",
           "result": {
             "kind": "named",
             "link": {
@@ -4773,12 +4967,14 @@
           "kind": "method",
           "name": "内容",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4797,7 +4993,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.内容",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.内容",
           "result": {
             "kind": "named",
             "link": {
@@ -4825,15 +5021,17 @@
           "kind": "method",
           "name": "取内容",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.取内容",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.取内容",
           "result": {
             "kind": "named",
             "link": {
@@ -4861,12 +5059,14 @@
           "kind": "method",
           "name": "启用",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4885,7 +5085,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.启用",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.启用",
           "result": {
             "kind": "named",
             "link": {
@@ -4913,12 +5113,14 @@
           "kind": "method",
           "name": "可见",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -4937,7 +5139,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.可见",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.可见",
           "result": {
             "kind": "named",
             "link": {
@@ -4965,12 +5167,14 @@
           "kind": "method",
           "name": "尺寸",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5004,7 +5208,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.尺寸",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.尺寸",
           "result": {
             "kind": "named",
             "link": {
@@ -5032,12 +5236,14 @@
           "kind": "method",
           "name": "最小尺寸",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5071,7 +5277,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.最小尺寸",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.最小尺寸",
           "result": {
             "kind": "named",
             "link": {
@@ -5099,12 +5305,14 @@
           "kind": "method",
           "name": "最大尺寸",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5138,7 +5346,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.最大尺寸",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.最大尺寸",
           "result": {
             "kind": "named",
             "link": {
@@ -5166,12 +5374,14 @@
           "kind": "method",
           "name": "工具提示",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5190,7 +5400,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.工具提示",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.工具提示",
           "result": {
             "kind": "named",
             "link": {
@@ -5218,15 +5428,17 @@
           "kind": "method",
           "name": "焦点",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.焦点",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.焦点",
           "result": {
             "kind": "named",
             "link": {
@@ -5254,12 +5466,14 @@
           "kind": "method",
           "name": "样式类",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5278,7 +5492,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.样式类",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.样式类",
           "result": {
             "kind": "named",
             "link": {
@@ -5306,12 +5520,14 @@
           "kind": "method",
           "name": "可访问名称",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5330,7 +5546,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.可访问名称",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.可访问名称",
           "result": {
             "kind": "named",
             "link": {
@@ -5358,12 +5574,14 @@
           "kind": "method",
           "name": "可访问描述",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5382,7 +5600,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.可访问描述",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.可访问描述",
           "result": {
             "kind": "named",
             "link": {
@@ -5410,12 +5628,14 @@
           "kind": "method",
           "name": "点击",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5435,8 +5655,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5457,7 +5678,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.点击",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.点击",
           "result": {
             "kind": "named",
             "link": {
@@ -5485,12 +5706,14 @@
           "kind": "method",
           "name": "双击",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5510,8 +5733,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5532,7 +5756,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.双击",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.双击",
           "result": {
             "kind": "named",
             "link": {
@@ -5560,12 +5784,14 @@
           "kind": "method",
           "name": "变化时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5585,8 +5811,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5607,7 +5834,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.变化时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.变化时",
           "result": {
             "kind": "named",
             "link": {
@@ -5635,12 +5862,14 @@
           "kind": "method",
           "name": "获得焦点时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5660,8 +5889,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5682,7 +5912,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.获得焦点时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.获得焦点时",
           "result": {
             "kind": "named",
             "link": {
@@ -5710,12 +5940,14 @@
           "kind": "method",
           "name": "失去焦点时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5735,8 +5967,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5757,7 +5990,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.失去焦点时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.失去焦点时",
           "result": {
             "kind": "named",
             "link": {
@@ -5785,12 +6018,14 @@
           "kind": "method",
           "name": "键盘按下时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5810,8 +6045,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5832,7 +6068,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.键盘按下时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.键盘按下时",
           "result": {
             "kind": "named",
             "link": {
@@ -5860,12 +6096,14 @@
           "kind": "method",
           "name": "键盘释放时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5885,8 +6123,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5907,7 +6146,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.键盘释放时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.键盘释放时",
           "result": {
             "kind": "named",
             "link": {
@@ -5935,12 +6174,14 @@
           "kind": "method",
           "name": "鼠标进入时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -5960,8 +6201,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -5982,7 +6224,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.鼠标进入时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.鼠标进入时",
           "result": {
             "kind": "named",
             "link": {
@@ -6010,12 +6252,14 @@
           "kind": "method",
           "name": "鼠标离开时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6035,8 +6279,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -6057,7 +6302,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.鼠标离开时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.鼠标离开时",
           "result": {
             "kind": "named",
             "link": {
@@ -6085,12 +6330,14 @@
           "kind": "method",
           "name": "鼠标移动时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6110,8 +6357,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -6132,7 +6380,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.鼠标移动时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.鼠标移动时",
           "result": {
             "kind": "named",
             "link": {
@@ -6160,12 +6408,14 @@
           "kind": "method",
           "name": "鼠标按下时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6185,8 +6435,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -6207,7 +6458,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.鼠标按下时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.鼠标按下时",
           "result": {
             "kind": "named",
             "link": {
@@ -6235,12 +6486,14 @@
           "kind": "method",
           "name": "鼠标释放时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6260,8 +6513,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -6282,7 +6536,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.鼠标释放时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.鼠标释放时",
           "result": {
             "kind": "named",
             "link": {
@@ -6310,12 +6564,14 @@
           "kind": "method",
           "name": "滚轮时",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6335,8 +6591,9 @@
                       "target": {
                         "kind": "class",
                         "module": {
-                          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-                          "namespace": "file"
+                          "module": "src/主.yx",
+                          "namespace": "package",
+                          "package": "yanxu-gui@2.0.0"
                         },
                         "name": "事件"
                       }
@@ -6357,7 +6614,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件.滚轮时",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件.滚轮时",
           "result": {
             "kind": "named",
             "link": {
@@ -6375,21 +6632,24 @@
       ],
       "name": "控件",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.控件",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.控件",
       "superclass": null,
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "控件"
       }
@@ -6417,12 +6677,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6495,7 +6757,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.文字.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.文字.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -6513,15 +6775,17 @@
       ],
       "name": "文字",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.文字",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.文字",
       "superclass": {
         "source": {
           "segments": [
@@ -6531,8 +6795,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -6540,8 +6805,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "文字"
       }
@@ -6569,12 +6835,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6647,7 +6915,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.按钮.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.按钮.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -6665,15 +6933,17 @@
       ],
       "name": "按钮",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.按钮",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.按钮",
       "superclass": {
         "source": {
           "segments": [
@@ -6683,8 +6953,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -6692,8 +6963,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "按钮"
       }
@@ -6721,12 +6993,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6799,7 +7073,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.输入框.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.输入框.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -6817,15 +7091,17 @@
       ],
       "name": "输入框",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.输入框",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.输入框",
       "superclass": {
         "source": {
           "segments": [
@@ -6835,8 +7111,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -6844,8 +7121,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "输入框"
       }
@@ -6873,12 +7151,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -6951,7 +7231,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.多行输入框.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.多行输入框.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -6969,15 +7249,17 @@
       ],
       "name": "多行输入框",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.多行输入框",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.多行输入框",
       "superclass": {
         "source": {
           "segments": [
@@ -6987,8 +7269,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -6996,8 +7279,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "多行输入框"
       }
@@ -7025,12 +7309,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -7103,7 +7389,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.复选框.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.复选框.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -7121,15 +7407,17 @@
       ],
       "name": "复选框",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.复选框",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.复选框",
       "superclass": {
         "source": {
           "segments": [
@@ -7139,8 +7427,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -7148,8 +7437,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "复选框"
       }
@@ -7177,12 +7467,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -7255,7 +7547,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.单选框.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.单选框.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -7273,15 +7565,17 @@
       ],
       "name": "单选框",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.单选框",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.单选框",
       "superclass": {
         "source": {
           "segments": [
@@ -7291,8 +7585,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -7300,8 +7595,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "单选框"
       }
@@ -7329,12 +7625,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -7407,7 +7705,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.下拉选择.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.下拉选择.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -7425,15 +7723,17 @@
       ],
       "name": "下拉选择",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.下拉选择",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.下拉选择",
       "superclass": {
         "source": {
           "segments": [
@@ -7443,8 +7743,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -7452,8 +7753,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "下拉选择"
       }
@@ -7481,12 +7783,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -7559,7 +7863,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.滑块.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.滑块.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -7577,15 +7881,17 @@
       ],
       "name": "滑块",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.滑块",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.滑块",
       "superclass": {
         "source": {
           "segments": [
@@ -7595,8 +7901,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -7604,8 +7911,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "滑块"
       }
@@ -7633,12 +7941,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -7711,7 +8021,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.进度条.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.进度条.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -7729,15 +8039,17 @@
       ],
       "name": "进度条",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.进度条",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.进度条",
       "superclass": {
         "source": {
           "segments": [
@@ -7747,8 +8059,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -7756,8 +8069,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "进度条"
       }
@@ -7785,12 +8099,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -7863,7 +8179,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.图片.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.图片.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -7881,15 +8197,17 @@
       ],
       "name": "图片",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.图片",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.图片",
       "superclass": {
         "source": {
           "segments": [
@@ -7899,8 +8217,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -7908,8 +8227,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "图片"
       }
@@ -7937,12 +8257,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8015,7 +8337,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.列表.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.列表.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -8033,15 +8355,17 @@
       ],
       "name": "列表",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.列表",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.列表",
       "superclass": {
         "source": {
           "segments": [
@@ -8051,8 +8375,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -8060,8 +8385,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "列表"
       }
@@ -8089,12 +8415,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8167,7 +8495,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.标签页.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.标签页.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -8185,15 +8513,17 @@
       ],
       "name": "标签页",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.标签页",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.标签页",
       "superclass": {
         "source": {
           "segments": [
@@ -8203,8 +8533,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -8212,8 +8543,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "标签页"
       }
@@ -8241,12 +8573,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8319,7 +8653,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.菜单.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.菜单.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -8337,15 +8671,17 @@
       ],
       "name": "菜单",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.菜单",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.菜单",
       "superclass": {
         "source": {
           "segments": [
@@ -8355,8 +8691,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -8364,8 +8701,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "菜单"
       }
@@ -8393,12 +8731,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8471,7 +8811,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -8499,12 +8839,14 @@
           "kind": "method",
           "name": "命令",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8547,7 +8889,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.命令",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.命令",
           "result": {
             "kind": "named",
             "link": {
@@ -8575,12 +8917,14 @@
           "kind": "method",
           "name": "清空",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8599,7 +8943,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.清空",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.清空",
           "result": {
             "kind": "named",
             "link": {
@@ -8627,12 +8971,14 @@
           "kind": "method",
           "name": "线段",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8722,7 +9068,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.线段",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.线段",
           "result": {
             "kind": "named",
             "link": {
@@ -8750,12 +9096,14 @@
           "kind": "method",
           "name": "矩形",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8830,7 +9178,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.矩形",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.矩形",
           "result": {
             "kind": "named",
             "link": {
@@ -8858,12 +9206,14 @@
           "kind": "method",
           "name": "圆",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -8925,7 +9275,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.圆",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.圆",
           "result": {
             "kind": "named",
             "link": {
@@ -8953,12 +9303,14 @@
           "kind": "method",
           "name": "文字",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -9035,7 +9387,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.文字",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.文字",
           "result": {
             "kind": "named",
             "link": {
@@ -9063,12 +9415,14 @@
           "kind": "method",
           "name": "图片",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -9143,7 +9497,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.图片",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.图片",
           "result": {
             "kind": "named",
             "link": {
@@ -9171,12 +9525,14 @@
           "kind": "method",
           "name": "裁剪",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -9236,7 +9592,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.裁剪",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.裁剪",
           "result": {
             "kind": "named",
             "link": {
@@ -9264,12 +9620,14 @@
           "kind": "method",
           "name": "变换",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -9329,7 +9687,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.变换",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.变换",
           "result": {
             "kind": "named",
             "link": {
@@ -9357,15 +9715,17 @@
           "kind": "method",
           "name": "重绘",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布.重绘",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布.重绘",
           "result": {
             "kind": "named",
             "link": {
@@ -9383,15 +9743,17 @@
       ],
       "name": "画布",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.画布",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.画布",
       "superclass": {
         "source": {
           "segments": [
@@ -9401,8 +9763,9 @@
         "target": {
           "kind": "class",
           "module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "name": "控件"
         }
@@ -9410,8 +9773,9 @@
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "画布"
       }
@@ -9458,12 +9822,14 @@
           "kind": "method",
           "name": "初始化",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [
             {
@@ -9482,7 +9848,7 @@
               }
             }
           ],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.定时器.初始化",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.定时器.初始化",
           "result": {
             "kind": "named",
             "link": {
@@ -9510,15 +9876,17 @@
           "kind": "method",
           "name": "取消",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.定时器.取消",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.定时器.取消",
           "result": {
             "kind": "named",
             "link": {
@@ -9546,15 +9914,17 @@
           "kind": "method",
           "name": "已取消",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.定时器.已取消",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.定时器.已取消",
           "result": {
             "kind": "named",
             "link": {
@@ -9582,15 +9952,17 @@
           "kind": "method",
           "name": "关闭",
           "original_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "owner_module": {
-            "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-            "namespace": "file"
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-gui@2.0.0"
           },
           "parameters": [],
-          "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.定时器.关闭",
+          "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.定时器.关闭",
           "result": {
             "kind": "named",
             "link": {
@@ -9608,21 +9980,24 @@
       ],
       "name": "定时器",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "protocols": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.定时器",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.定时器",
       "superclass": null,
       "type_id": {
         "kind": "class",
         "module": {
-          "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-          "namespace": "file"
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-gui@2.0.0"
         },
         "name": "定时器"
       }
@@ -9639,15 +10014,17 @@
       "kind": "function",
       "name": "剪贴板读取",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.剪贴板读取",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.剪贴板读取",
       "result": {
         "kind": "union",
         "variants": [
@@ -9690,12 +10067,14 @@
       "kind": "function",
       "name": "剪贴板写入",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [
         {
@@ -9714,7 +10093,7 @@
           }
         }
       ],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.剪贴板写入",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.剪贴板写入",
       "result": {
         "kind": "named",
         "link": {
@@ -9741,12 +10120,14 @@
       "kind": "function",
       "name": "打开文件",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [
         {
@@ -9789,7 +10170,7 @@
           }
         }
       ],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.打开文件",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.打开文件",
       "result": {
         "kind": "union",
         "variants": [
@@ -9832,12 +10213,14 @@
       "kind": "function",
       "name": "打开多个文件",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [
         {
@@ -9880,7 +10263,7 @@
           }
         }
       ],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.打开多个文件",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.打开多个文件",
       "result": {
         "kind": "union",
         "variants": [
@@ -9936,12 +10319,14 @@
       "kind": "function",
       "name": "保存文件",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [
         {
@@ -9984,7 +10369,7 @@
           }
         }
       ],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.保存文件",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.保存文件",
       "result": {
         "kind": "union",
         "variants": [
@@ -10027,12 +10412,14 @@
       "kind": "function",
       "name": "选择目录",
       "original_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "owner_module": {
-        "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-        "namespace": "file"
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-gui@2.0.0"
       },
       "parameters": [
         {
@@ -10075,7 +10462,7 @@
           }
         }
       ],
-      "qualified_name": "文件:/tmp/work/yanxu-gui/src/主.yx.选择目录",
+      "qualified_name": "包:yanxu-gui@2.0.0/src/主.yx.选择目录",
       "result": {
         "kind": "union",
         "variants": [
@@ -10111,7 +10498,8 @@
   "language": "yanxu",
   "module": "主",
   "module_id": {
-    "canonical_path": "/tmp/work/yanxu-gui/src/主.yx",
-    "namespace": "file"
+    "module": "src/主.yx",
+    "namespace": "package",
+    "package": "yanxu-gui@2.0.0"
   }
 }

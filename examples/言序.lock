@@ -4,16 +4,16 @@ target = "x86_64-unknown-linux-gnu"
 generator = "2.0.0"
 
 [root_dependencies]
-"言窗" = "yanxu-gui@2.0.0#a5b4b144f221-d7e8fa979682e9fe"
+"言窗" = "yanxu-gui@2.0.0#a5b4b144f221-09453755867dee8a"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "yanxu-gui@2.0.0#a5b4b144f221-d7e8fa979682e9fe"
+id = "yanxu-gui@2.0.0#a5b4b144f221-09453755867dee8a"
 name = "yanxu-gui"
 version = "2.0.0"
 source = "path:.."
-checksum = "d7e8fa979682e9fe2913199c44db13238676a8247a898fb5a19f392aad78276b"
+checksum = "09453755867dee8a569dff9c2420a5445dea64e2be1a68415624cce729d6f448"
 entry = "src/主.yx"
 target = "x86_64-unknown-linux-gnu"
 minimum_yanxu = ">=2.0.0"
