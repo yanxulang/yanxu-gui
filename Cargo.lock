@@ -3847,7 +3847,7 @@ checksum = "3ae8337f8a065cfc972643663ea4279e04e7256de865aa66fe25cec5fb912d3f"
 
 [[package]]
 name = "yanxu-gui-native"
-version = "1.0.2"
+version = "2.0.0"
 dependencies = [
  "arboard",
  "eframe",
@@ -3859,8 +3859,8 @@ dependencies = [
 
 [[package]]
 name = "yanxu-native-sdk"
-version = "2.0.0-rc.1"
-source = "git+https://github.com/yanxulang/yanxu?rev=6e6e6ffed828b641f7d9c9b8804315734c6661e0#6e6e6ffed828b641f7d9c9b8804315734c6661e0"
+version = "2.0.0"
+source = "git+https://github.com/yanxulang/yanxu?rev=8e8bf6a7d6ba0c782b520c777b0141042d69f932#8e8bf6a7d6ba0c782b520c777b0141042d69f932"
 
 [[package]]
 name = "yoke"

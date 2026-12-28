@@ -77,11 +77,11 @@ jobs:
           test "$(find tests -maxdepth 1 -type f -name '*.yx' | wc -l)" -eq 3
           test "$(grep -h -o '测试\.' tests/*.yx | wc -l)" -eq 38
           test "$(find docs -maxdepth 1 -type f -name '*.md' | wc -l)" -eq 9
-          grep -Fxq 'version = "1.0.2"' Cargo.toml
+          grep -Fxq 'version = "2.0.0"' Cargo.toml
           grep -Fxq 'rust-version = "1.92"' Cargo.toml
           grep -Fxq '名称 = "yanxu-gui"' 言序.toml.in
-          grep -Fxq '版本 = "1.0.2"' 言序.toml.in
-          grep -Fxq '言序 = ">=1.1.12"' 言序.toml.in
+          grep -Fxq '版本 = "2.0.0"' 言序.toml.in
+          grep -Fxq '言序 = ">=2.0.0"' 言序.toml.in
           grep -Fxq '许可 = "MIT OR Apache-2.0"' 言序.toml.in
           grep -Fxq '默认 = "src/主.yx"' 言序.toml.in
           grep -Fxq '原生扩展 = true' 言序.toml.in
@@ -90,9 +90,9 @@ jobs:
           grep -Fxq '文件对话框 = true' 言序.toml.in
           grep -Fxq 'ABI = 2' 言序.toml.in
           for manifest in examples/言序.toml tests/言序.toml; do
-            grep -Fxq '版本 = "1.0.2"' "$manifest"
-            grep -Fxq '言序 = ">=1.1.12"' "$manifest"
-            grep -Fq '版 = "^1.0"' "$manifest"
+            grep -Fxq '版本 = "2.0.0"' "$manifest"
+            grep -Fxq '言序 = ">=2.0.0"' "$manifest"
+            grep -Fq '版 = "^2.0"' "$manifest"
             grep -Fxq '原生扩展 = true' "$manifest"
             grep -Fxq '图形界面 = true' "$manifest"
           done
@@ -100,8 +100,8 @@ jobs:
           grep -Fxq '文件对话框 = true' examples/言序.toml
           grep -Fxq '剪贴板 = false' tests/言序.toml
           grep -Fxq '文件对话框 = false' tests/言序.toml
-          grep -Fxq 'generator = "1.1.12"' examples/言序.lock
-          grep -Fxq 'generator = "1.1.12"' tests/言序.lock
+          grep -Fxq 'generator = "2.0.0"' examples/言序.lock
+          grep -Fxq 'generator = "2.0.0"' tests/言序.lock
           for heading in '## 主要能力' '## 安装' '## 五分钟示例' \
             '## 错误处理' '## 权限' '## 兼容性与已知限制' '## 文档'; do
             grep -Fxq "$heading" README.md
@@ -123,15 +123,15 @@ jobs:
       - name: 生成只含当前真实制品的包清单
         shell: bash
         run: ./scripts/prepare-current.sh
-      - name: 检出固定的言序 1.1.12 工具链
+      - name: 检出固定的言序 2.0.0 工具链
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           repository: YanXuLang/yanxu
           path: .yanxu/toolchain
-          ref: 0e66486b4723ba96ed0ee67a43f301a03da062d0 # yanxu 1.1.12
-      - name: 构建并核对言序 1.1.12
+          ref: 8e8bf6a7d6ba0c782b520c777b0141042d69f932 # yanxu 2.0.0
+      - name: 构建并核对言序 2.0.0
         env:
-          YANXU_BUILD_SHA: 0e66486b4723ba96ed0ee67a43f301a03da062d0
+          YANXU_BUILD_SHA: 8e8bf6a7d6ba0c782b520c777b0141042d69f932
         shell: bash
         run: |
           set -euo pipefail
@@ -140,8 +140,8 @@ jobs:
           if [[ "$RUNNER_OS" == "Windows" ]]; then suffix=".exe"; fi
           core="$GITHUB_WORKSPACE/.yanxu/toolchain/target/release/yanxu$suffix"
           "$core" 版本 --json > "$RUNNER_TEMP/yanxu-version.json"
-          jq -e '.schema_version == 2 and .version == "1.1.12" and
-            .commit_sha == "0e66486b4723ba96ed0ee67a43f301a03da062d0"' \
+          jq -e '.schema_version == 2 and .version == "2.0.0" and
+            .commit_sha == "8e8bf6a7d6ba0c782b520c777b0141042d69f932"' \
             "$RUNNER_TEMP/yanxu-version.json"
       - name: 锁图、示例、公共规格与 API 漂移
         shell: bash
@@ -173,7 +173,7 @@ jobs:
               -e '/^checksum = /d' \
               -e '/^path = "dist\//d' \
               -e '/^size = /d' \
-              -e 's/(yanxu-gui@1\.0\.2#)[^"]+/\1<dynamic>/g' "$1"
+              -e 's/(yanxu-gui@2\.0\.0#)[^"]+/\1<dynamic>/g' "$1"
           }
           normalize_lock "$RUNNER_TEMP/examples-committed.lock" \
             > "$RUNNER_TEMP/examples-committed.normalized"
@@ -331,8 +331,8 @@ jobs:
           done
           test "$(find dist -type f | wc -l)" -eq 6
           test "$(grep -c '^\[原生\.' 言序.toml)" -eq 6
-          grep -Fxq '版本 = "1.0.2"' 言序.toml
-          grep -Fxq '言序 = ">=1.1.12"' 言序.toml
+          grep -Fxq '版本 = "2.0.0"' 言序.toml
+          grep -Fxq '言序 = ">=2.0.0"' 言序.toml
           grep -Fxq 'ABI = 2' 言序.toml
           tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
             -czf yanxu-gui-six-targets.tar.gz \
