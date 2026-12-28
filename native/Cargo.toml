@@ -15,7 +15,7 @@ eframe = { version = "0.35.0", default-features = false, features = ["accesskit"
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
 rfd = { version = "0.17.2", default-features = false, features = ["xdg-portal", "wayland"] }
 sha2 = "0.10.9"
-yanxu-native-sdk = { git = "https://github.com/yanxulang/yanxu", rev = "6e6e6ffed828b641f7d9c9b8804315734c6661e0" }
+yanxu-native-sdk = { git = "https://github.com/yanxulang/yanxu", rev = "8e8bf6a7d6ba0c782b520c777b0141042d69f932" }
 
 [target.'cfg(target_os = "windows")'.dependencies]
 rfd = { version = "0.17.2", default-features = false, features = ["common-controls-v6"] }
