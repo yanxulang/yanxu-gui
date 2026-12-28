@@ -11,8 +11,8 @@
           "type": "误"
         }
       ],
-      "result": "典",
-      "signature": "法（误）：典",
+      "result": "典<文，任意>",
+      "signature": "法（误）：典<文，任意>",
       "static": false
     },
     {
@@ -23,7 +23,7 @@
           "name": "数据",
           "readonly": false,
           "static": false,
-          "type": "典"
+          "type": "典<文，任意>"
         }
       ],
       "kind": "class",
@@ -36,11 +36,11 @@
           "parameters": [
             {
               "name": "数据",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（典）：任意",
+          "signature": "法（典<文，任意>）：任意",
           "static": false
         },
         {
@@ -204,11 +204,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "窗口",
-          "signature": "法（典）：窗口",
+          "signature": "法（典<文，任意>）：窗口",
           "static": false
         },
         {
@@ -285,8 +285,8 @@
           "kind": "method",
           "name": "调试快照",
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "result": "典<文，任意>",
+          "signature": "法（）：典<文，任意>",
           "static": false
         }
       ],
@@ -319,11 +319,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，典）：任意",
+          "signature": "法（原生资源，典<文，任意>）：任意",
           "static": false
         },
         {
@@ -334,11 +334,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -349,11 +349,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -364,11 +364,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -379,11 +379,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -394,11 +394,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -632,8 +632,8 @@
           "kind": "method",
           "name": "位置",
           "parameters": [],
-          "result": "列",
-          "signature": "法（）：列",
+          "result": "列<任意>",
+          "signature": "法（）：列<任意>",
           "static": false
         }
       ],
@@ -670,11 +670,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         },
         {
@@ -725,11 +725,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "输入框",
-          "signature": "法（典）：输入框",
+          "signature": "法（典<文，任意>）：输入框",
           "static": false
         },
         {
@@ -740,11 +740,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "多行输入框",
-          "signature": "法（典）：多行输入框",
+          "signature": "法（典<文，任意>）：多行输入框",
           "static": false
         },
         {
@@ -916,11 +916,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "画布",
-          "signature": "法（典）：画布",
+          "signature": "法（典<文，任意>）：画布",
           "static": false
         },
         {
@@ -931,11 +931,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -946,11 +946,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -961,11 +961,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         },
         {
@@ -976,11 +976,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "布局",
-          "signature": "法（典）：布局",
+          "signature": "法（典<文，任意>）：布局",
           "static": false
         }
       ],
@@ -1017,11 +1017,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         },
         {
@@ -1529,11 +1529,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1562,11 +1562,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1595,11 +1595,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1628,11 +1628,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1661,11 +1661,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1694,11 +1694,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1727,11 +1727,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1760,11 +1760,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1793,11 +1793,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1826,11 +1826,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1859,11 +1859,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1892,11 +1892,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1925,11 +1925,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         }
       ],
@@ -1958,11 +1958,11 @@
             },
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（原生资源，文，典）：任意",
+          "signature": "法（原生资源，文，典<文，任意>）：任意",
           "static": false
         },
         {
@@ -1973,11 +1973,11 @@
           "parameters": [
             {
               "name": "配置",
-              "type": "典"
+              "type": "典<文，任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（典）：任意",
+          "signature": "法（典<文，任意>）：任意",
           "static": false
         },
         {
@@ -2003,11 +2003,11 @@
           "parameters": [
             {
               "name": "起点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "终点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "颜色",
@@ -2019,7 +2019,7 @@
             }
           ],
           "result": "任意",
-          "signature": "法（列，列，文，数）：任意",
+          "signature": "法（列<任意>，列<任意>，文，数）：任意",
           "static": false
         },
         {
@@ -2030,11 +2030,11 @@
           "parameters": [
             {
               "name": "起点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "终点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "颜色",
@@ -2042,7 +2042,7 @@
             }
           ],
           "result": "任意",
-          "signature": "法（列，列，文）：任意",
+          "signature": "法（列<任意>，列<任意>，文）：任意",
           "static": false
         },
         {
@@ -2053,7 +2053,7 @@
           "parameters": [
             {
               "name": "圆心",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "半径",
@@ -2065,7 +2065,7 @@
             }
           ],
           "result": "任意",
-          "signature": "法（列，数，文）：任意",
+          "signature": "法（列<任意>，数，文）：任意",
           "static": false
         },
         {
@@ -2076,7 +2076,7 @@
           "parameters": [
             {
               "name": "位置",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "内容",
@@ -2092,7 +2092,7 @@
             }
           ],
           "result": "任意",
-          "signature": "法（列，文，文，数）：任意",
+          "signature": "法（列<任意>，文，文，数）：任意",
           "static": false
         },
         {
@@ -2103,11 +2103,11 @@
           "parameters": [
             {
               "name": "起点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "终点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "内容",
@@ -2115,7 +2115,7 @@
             }
           ],
           "result": "任意",
-          "signature": "法（列，列，字节串）：任意",
+          "signature": "法（列<任意>，列<任意>，字节串）：任意",
           "static": false
         },
         {
@@ -2126,15 +2126,15 @@
           "parameters": [
             {
               "name": "起点",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "终点",
-              "type": "列"
+              "type": "列<任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（列，列）：任意",
+          "signature": "法（列<任意>，列<任意>）：任意",
           "static": false
         },
         {
@@ -2145,15 +2145,15 @@
           "parameters": [
             {
               "name": "平移",
-              "type": "列"
+              "type": "列<任意>"
             },
             {
               "name": "缩放",
-              "type": "列"
+              "type": "列<任意>"
             }
           ],
           "result": "任意",
-          "signature": "法（列，列）：任意",
+          "signature": "法（列<任意>，列<任意>）：任意",
           "static": false
         },
         {
@@ -2267,11 +2267,11 @@
       "parameters": [
         {
           "name": "配置",
-          "type": "典"
+          "type": "典<文，任意>"
         }
       ],
       "result": "文|空",
-      "signature": "法（典）：文|空",
+      "signature": "法（典<文，任意>）：文|空",
       "static": false
     },
     {
@@ -2282,11 +2282,11 @@
       "parameters": [
         {
           "name": "配置",
-          "type": "典"
+          "type": "典<文，任意>"
         }
       ],
       "result": "列<文>|空",
-      "signature": "法（典）：列<文>|空",
+      "signature": "法（典<文，任意>）：列<文>|空",
       "static": false
     },
     {
@@ -2297,11 +2297,11 @@
       "parameters": [
         {
           "name": "配置",
-          "type": "典"
+          "type": "典<文，任意>"
         }
       ],
       "result": "文|空",
-      "signature": "法（典）：文|空",
+      "signature": "法（典<文，任意>）：文|空",
       "static": false
     },
     {
@@ -2312,11 +2312,11 @@
       "parameters": [
         {
           "name": "配置",
-          "type": "典"
+          "type": "典<文，任意>"
         }
       ],
       "result": "文|空",
-      "signature": "法（典）：文|空",
+      "signature": "法（典<文，任意>）：文|空",
       "static": false
     }
   ],
